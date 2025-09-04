@@ -1,0 +1,15 @@
+# Ignorar entorno virtual
+venv/
+
+# Ignorar cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar configuración de VS Code
+.vscode/
+
+# Archivos del sistema (Windows / Mac)
+.DS_Store
+Thumbs.db
