@@ -1,30 +1,58 @@
 # Face Detection Demo
 
-Es un proyecto muy simple en **Python + OpenCV** para probar detección de caras en tiempo real.
+A simple real-time face detection demo built with **Python** and **OpenCV**.
 
-## ¿Qué hace?
+The goal of this project is to practise Python basics, OpenCV usage, project structure and clean code conventions through a small computer vision example.
 
-- Abre la cámara del ordenador.
-- Detecta caras utilizando el clasificador Haar Cascade (incluido en OpenCV).
-- Dibuja un rectángulo alrededor de la cara detectada.
-- Pulsa **Espacio** para cambiar el color del rectángulo (verde o rojo).
-- Pulsa **Q** para cerrar el programa.
+## What it does
 
-## Buenas prácticas y convenciones usadas
+- Opens the computer webcam.
+- Detects faces in real time using OpenCV's Haar Cascade classifier.
+- Draws a rectangle around each detected face.
+- Press `Space` to switch the rectangle colour between green and red.
+- Press `Q` to close the application.
 
-Este proyecto sigue las convenciones de PEP8, la guía de estilo de Python:
+## Technologies used
 
-- Indentación de 4 espacios, en lugar de llaves {} como en C# o JavaScript, tampoco se usan ;
-- Variables y funciones → snake_case (ej: face_cascade, main()).
-- Clases → CamelCase (ej: FaceDetector).
-- Constantes → MAYÚSCULAS con guiones bajos (ej: DEFAULT_COLOR).
-- Código dividido en una función principal (main) y un punto de entrada (if __name__ == "__main__":).
+- Python
+- OpenCV
+- Haar Cascade classifier
 
-## Requisitos
+## Good practices followed
 
-- Python 3.10+
-- Instalar dependencias, ejecutar en la raiz del proyecto: pip install -r requirements.txt
+This project follows basic Python conventions inspired by **PEP 8**:
 
-## Ejecución
+- 4-space indentation.
+- `snake_case` for variables and functions.
+- `CamelCase` for classes.
+- `UPPER_CASE` for constants.
+- Code organised around a `main()` function.
+- Standard Python entry point using:
 
-Ejecutar desde la carpeta src: python main.py
+```python
+if __name__ == "__main__":
+    main()
+```
+
+## Requirements
+
+- Python 3.10 or higher
+- Webcam access
+
+Install the project dependencies from the project root:
+
+```bash
+pip install -r requirements.txt
+```
+
+## How to run
+
+Run the application from the `src` folder:
+
+```bash
+python main.py
+```
+
+## Notes
+
+This is a learning project created to practise Python and OpenCV fundamentals. It is intentionally simple and focused on readability, basic structure and experimentation.
